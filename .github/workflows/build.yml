@@ -18,7 +18,7 @@ jobs:
       - name: Extract source ZIP automatically
         run: |
           set -e
-          ZIP_FILE="PENG_MOBI_PRO_source.zip"
+          ZIP_FILE="PENG_MOBI_PRO_sourcee.zip"
           test -f "$ZIP_FILE" || { echo "ZIP source tidak ditemukan: $ZIP_FILE"; exit 1; }
           mkdir -p app-source
           unzip -o "$ZIP_FILE" -d app-source
